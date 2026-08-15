@@ -1,0 +1,11 @@
+phase,config_id,config_name,case_count,passed,pass_rate,tool_exact_rate,mean_precision,mean_recall,mean_latency_ms
+TRAINING,A,baseline_contains,9,9,1.0,1.0,1.0,1.0,3.563
+TRAINING,B,exact_lookup,9,8,0.8889,0.8571,0.8889,0.8889,3.535
+TRAINING,C,available_only,9,8,0.8889,0.8571,1.0,0.9722,3.52
+TRAINING,D,limited_results,9,7,0.7778,0.7143,1.0,0.8778,4.394
+TRAINING,E,case_sensitive_detailed_prompt,9,8,0.8889,1.0,0.8889,0.8889,4.183
+TEST,A,baseline_contains,10,7,0.7,0.8571,0.8,0.75,3.932
+TEST,B,exact_lookup,10,6,0.6,0.7143,0.6,0.6,3.429
+TEST,C,available_only,10,7,0.7,0.8571,0.8,0.75,2.914
+TEST,D,limited_results,10,5,0.5,0.5714,0.8,0.61,3.366
+TEST,E,case_sensitive_detailed_prompt,10,8,0.8,0.7143,0.9,0.85,5.112

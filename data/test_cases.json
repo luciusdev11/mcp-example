@@ -1,0 +1,74 @@
+[
+  {
+    "id": "TE-01",
+    "kind": "tool",
+    "title": "Sherlock Holmes",
+    "expected_ids": ["BK008"],
+    "description": "A partial title should find The Adventures of Sherlock Holmes."
+  },
+  {
+    "id": "TE-02",
+    "kind": "tool",
+    "title": "the",
+    "expected_ids": ["BK004", "BK005", "BK006", "BK007", "BK008", "BK010", "BK011", "BK013", "BK014", "BK015"],
+    "description": "A common token tests recall and the effect of a result limit."
+  },
+  {
+    "id": "TE-03",
+    "kind": "tool",
+    "title": "DUNE",
+    "expected_ids": ["BK018"],
+    "description": "Uppercase input tests case normalization."
+  },
+  {
+    "id": "TE-04",
+    "kind": "tool",
+    "genre": "Mystery",
+    "expected_ids": ["BK008", "BK009", "BK010", "BK011", "BK026"],
+    "description": "A held-out genre filter tests a different parameter type."
+  },
+  {
+    "id": "TE-05",
+    "kind": "tool",
+    "author": "Arthur Conan Doyle",
+    "expected_ids": ["BK008", "BK009", "BK010", "BK011"],
+    "description": "A held-out author filter tests multi-record retrieval."
+  },
+  {
+    "id": "TE-06",
+    "kind": "tool",
+    "published_year": "1926",
+    "expected_ids": ["BK026"],
+    "description": "A held-out year filter tests numeric-looking input represented as a string."
+  },
+  {
+    "id": "TE-07",
+    "kind": "tool",
+    "published_year": "twenty twenty",
+    "expected_error": true,
+    "description": "An invalid year should be rejected by the Server with a structured error."
+  },
+  {
+    "id": "TE-08",
+    "kind": "resource",
+    "book_id": "BK999",
+    "expected_error": true,
+    "description": "An unknown URI should return a structured error instead of crashing the Client."
+  },
+  {
+    "id": "TE-09",
+    "kind": "prompt",
+    "author": "Agatha Christie",
+    "max_items": 5,
+    "tone": "detailed",
+    "description": "A different Prompt argument should generate an author-based instruction."
+  },
+  {
+    "id": "TE-10",
+    "kind": "prompt",
+    "published_year": "1997",
+    "max_items": 5,
+    "tone": "detailed",
+    "description": "A year argument should be reflected in the reusable instruction."
+  }
+]

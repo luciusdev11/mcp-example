@@ -1,0 +1,302 @@
+[
+  {
+    "id": "BK001",
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "published_year": 2008,
+    "genre": "Software Engineering",
+    "available_copies": 2,
+    "location": "Main Library - Shelf A12",
+    "summary": "A practical guide to writing readable, maintainable software."
+  },
+  {
+    "id": "BK002",
+    "title": "Design Patterns",
+    "author": "Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides",
+    "published_year": 1994,
+    "genre": "Software Engineering",
+    "available_copies": 0,
+    "location": "Main Library - Shelf A14",
+    "summary": "A reference collection of reusable object-oriented design solutions."
+  },
+  {
+    "id": "BK003",
+    "title": "Python Crash Course",
+    "author": "Eric Matthes",
+    "published_year": 2019,
+    "genre": "Programming",
+    "available_copies": 4,
+    "location": "Main Library - Shelf A18",
+    "summary": "A hands-on introduction to Python programming through projects."
+  },
+  {
+    "id": "BK004",
+    "title": "Harry Potter and the Philosopher's Stone",
+    "author": "J. K. Rowling",
+    "published_year": 1997,
+    "genre": "Fantasy",
+    "available_copies": 3,
+    "location": "Main Library - Fantasy F01",
+    "summary": "The first school-year adventure of a young wizard discovering a hidden magical world."
+  },
+  {
+    "id": "BK005",
+    "title": "Harry Potter and the Chamber of Secrets",
+    "author": "J. K. Rowling",
+    "published_year": 1998,
+    "genre": "Fantasy",
+    "available_copies": 2,
+    "location": "Main Library - Fantasy F02",
+    "summary": "A mysterious chamber threatens the students of Hogwarts."
+  },
+  {
+    "id": "BK006",
+    "title": "Harry Potter and the Prisoner of Azkaban",
+    "author": "J. K. Rowling",
+    "published_year": 1999,
+    "genre": "Fantasy",
+    "available_copies": 1,
+    "location": "Main Library - Fantasy F03",
+    "summary": "Harry confronts secrets from his family's past during his third year at Hogwarts."
+  },
+  {
+    "id": "BK007",
+    "title": "Harry Potter and the Goblet of Fire",
+    "author": "J. K. Rowling",
+    "published_year": 2000,
+    "genre": "Fantasy",
+    "available_copies": 0,
+    "location": "Main Library - Fantasy F04",
+    "summary": "An unexpected contestant enters a dangerous international wizarding tournament."
+  },
+  {
+    "id": "BK008",
+    "title": "The Adventures of Sherlock Holmes",
+    "author": "Arthur Conan Doyle",
+    "published_year": 1892,
+    "genre": "Mystery",
+    "available_copies": 3,
+    "location": "Main Library - Mystery M01",
+    "summary": "A collection of classic detective cases solved by Sherlock Holmes and Dr. Watson."
+  },
+  {
+    "id": "BK009",
+    "title": "A Study in Scarlet",
+    "author": "Arthur Conan Doyle",
+    "published_year": 1887,
+    "genre": "Mystery",
+    "available_copies": 2,
+    "location": "Main Library - Mystery M02",
+    "summary": "The first novel introducing the partnership of Sherlock Holmes and Dr. Watson."
+  },
+  {
+    "id": "BK010",
+    "title": "The Hound of the Baskervilles",
+    "author": "Arthur Conan Doyle",
+    "published_year": 1902,
+    "genre": "Mystery",
+    "available_copies": 1,
+    "location": "Main Library - Mystery M03",
+    "summary": "A family legend and a sinister moor surround one of Holmes's most famous cases."
+  },
+  {
+    "id": "BK011",
+    "title": "The Sign of Four",
+    "author": "Arthur Conan Doyle",
+    "published_year": 1890,
+    "genre": "Mystery",
+    "available_copies": 2,
+    "location": "Main Library - Mystery M04",
+    "summary": "A treasure, a secret pact, and a missing man lead Holmes into a complex investigation."
+  },
+  {
+    "id": "BK012",
+    "title": "The Hobbit",
+    "author": "J. R. R. Tolkien",
+    "published_year": 1937,
+    "genre": "Fantasy",
+    "available_copies": 4,
+    "location": "Main Library - Fantasy F10",
+    "summary": "Bilbo Baggins joins an unexpected journey to reclaim a mountain kingdom."
+  },
+  {
+    "id": "BK013",
+    "title": "The Fellowship of the Ring",
+    "author": "J. R. R. Tolkien",
+    "published_year": 1954,
+    "genre": "Fantasy",
+    "available_copies": 2,
+    "location": "Main Library - Fantasy F11",
+    "summary": "The first volume of an epic quest to destroy a powerful ring."
+  },
+  {
+    "id": "BK014",
+    "title": "The Two Towers",
+    "author": "J. R. R. Tolkien",
+    "published_year": 1954,
+    "genre": "Fantasy",
+    "available_copies": 1,
+    "location": "Main Library - Fantasy F12",
+    "summary": "The fellowship is divided as the struggle for Middle-earth intensifies."
+  },
+  {
+    "id": "BK015",
+    "title": "The Return of the King",
+    "author": "J. R. R. Tolkien",
+    "published_year": 1955,
+    "genre": "Fantasy",
+    "available_copies": 1,
+    "location": "Main Library - Fantasy F13",
+    "summary": "The final volume of the quest to end the threat of the One Ring."
+  },
+  {
+    "id": "BK016",
+    "title": "1984",
+    "author": "George Orwell",
+    "published_year": 1949,
+    "genre": "Dystopian Fiction",
+    "available_copies": 3,
+    "location": "Main Library - Classics C01",
+    "summary": "A classic novel about surveillance, control, and individual freedom."
+  },
+  {
+    "id": "BK017",
+    "title": "Animal Farm",
+    "author": "George Orwell",
+    "published_year": 1945,
+    "genre": "Political Satire",
+    "available_copies": 2,
+    "location": "Main Library - Classics C02",
+    "summary": "A short allegorical story about power, revolution, and corruption."
+  },
+  {
+    "id": "BK018",
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "published_year": 1965,
+    "genre": "Science Fiction",
+    "available_copies": 3,
+    "location": "Main Library - Science Fiction S01",
+    "summary": "A sweeping science-fiction story set on a desert planet central to interstellar politics."
+  },
+  {
+    "id": "BK019",
+    "title": "Foundation",
+    "author": "Isaac Asimov",
+    "published_year": 1951,
+    "genre": "Science Fiction",
+    "available_copies": 2,
+    "location": "Main Library - Science Fiction S02",
+    "summary": "Scientists attempt to preserve knowledge as a vast empire faces decline."
+  },
+  {
+    "id": "BK020",
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "published_year": 1925,
+    "genre": "Classic Literature",
+    "available_copies": 3,
+    "location": "Main Library - Classics C10",
+    "summary": "A story of ambition, longing, and wealth in 1920s America."
+  },
+  {
+    "id": "BK021",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "published_year": 1813,
+    "genre": "Romance",
+    "available_copies": 4,
+    "location": "Main Library - Classics C11",
+    "summary": "A witty novel about family, social expectations, and an unlikely romance."
+  },
+  {
+    "id": "BK022",
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "published_year": 1960,
+    "genre": "Classic Literature",
+    "available_copies": 2,
+    "location": "Main Library - Classics C12",
+    "summary": "A coming-of-age story that examines justice and prejudice in a small town."
+  },
+  {
+    "id": "BK023",
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "published_year": 1988,
+    "genre": "Adventure Fiction",
+    "available_copies": 5,
+    "location": "Main Library - Fiction A01",
+    "summary": "A young shepherd follows a dream of treasure and personal discovery."
+  },
+  {
+    "id": "BK024",
+    "title": "The Da Vinci Code",
+    "author": "Dan Brown",
+    "published_year": 2003,
+    "genre": "Mystery Thriller",
+    "available_copies": 1,
+    "location": "Main Library - Mystery M10",
+    "summary": "A symbologist follows a trail of clues after a murder at the Louvre."
+  },
+  {
+    "id": "BK025",
+    "title": "The Girl with the Dragon Tattoo",
+    "author": "Stieg Larsson",
+    "published_year": 2005,
+    "genre": "Crime Fiction",
+    "available_copies": 2,
+    "location": "Main Library - Mystery M11",
+    "summary": "An investigative journalist and a gifted researcher examine a decades-old disappearance."
+  },
+  {
+    "id": "BK026",
+    "title": "The Murder of Roger Ackroyd",
+    "author": "Agatha Christie",
+    "published_year": 1926,
+    "genre": "Mystery",
+    "available_copies": 3,
+    "location": "Main Library - Mystery M12",
+    "summary": "Hercule Poirot investigates a murder in a quiet English village."
+  },
+  {
+    "id": "BK027",
+    "title": "The Little Prince",
+    "author": "Antoine de Saint-Exupéry",
+    "published_year": 1943,
+    "genre": "Philosophical Fiction",
+    "available_copies": 4,
+    "location": "Main Library - Classics C20",
+    "summary": "A poetic tale about friendship, wonder, and seeing beyond appearances."
+  },
+  {
+    "id": "BK028",
+    "title": "The Kite Runner",
+    "author": "Khaled Hosseini",
+    "published_year": 2003,
+    "genre": "Historical Fiction",
+    "available_copies": 2,
+    "location": "Main Library - Fiction H01",
+    "summary": "A story of friendship, guilt, and redemption across decades of Afghan history."
+  },
+  {
+    "id": "BK029",
+    "title": "The Book Thief",
+    "author": "Markus Zusak",
+    "published_year": 2005,
+    "genre": "Historical Fiction",
+    "available_copies": 3,
+    "location": "Main Library - Fiction H02",
+    "summary": "A young girl finds comfort in books during wartime Germany."
+  },
+  {
+    "id": "BK030",
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "published_year": 1818,
+    "genre": "Gothic Science Fiction",
+    "available_copies": 2,
+    "location": "Main Library - Classics C21",
+    "summary": "A scientist's experiment raises enduring questions about ambition and responsibility."
+  }
+]

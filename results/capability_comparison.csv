@@ -1,0 +1,4 @@
+capability,purpose,input,output,training_cases,training_pass_rate,test_cases,test_pass_rate
+Tool,Perform an action,"Title, author, genre, year, and control parameters",Matching book records or a structured validation error,35,0.8857,35,0.7429
+Resource,Provide readable data,library://books/{book_id},One structured book record or a not-found error,5,1.0,5,1.0
+Prompt,Provide reusable instructions,"Genre, author, year, tone, and item count",A generated librarian instruction,5,0.8,10,0.2

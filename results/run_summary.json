@@ -1,0 +1,16 @@
+{
+  "best_training_config": "A",
+  "best_training_config_name": "baseline_contains",
+  "best_test_config": "E",
+  "best_test_config_name": "case_sensitive_detailed_prompt",
+  "training_cases": 9,
+  "test_cases": 10,
+  "configurations": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "generated_utc": "2026-08-10T09:53:51.415171+00:00"
+}

@@ -1,0 +1,4 @@
+mcp[cli]==2.0.0
+ipykernel>=6
+nbclient>=0.10
+nbformat>=5

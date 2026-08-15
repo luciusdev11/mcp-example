@@ -1,0 +1,120 @@
+MCP PYTHON SDK ROUND 2 - TRAINING LOG
+Generated (UTC): 2026-08-10T09:53:51.402857+00:00
+Transport: stdio
+Server: Campus Library Experiment Server
+
+CONFIG A - baseline_contains
+Parameters: {"available_only": false, "case_sensitive": false, "limit": 5, "match_mode": "contains", "prompt_max_items": 3, "prompt_tone": "concise"}
+Discovered tools: search_books
+[PASS] TR-01 (tool) score=1 latency_ms=4.064 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": false, "books": [{"author": "J. K. Rowling", "available_copies": 3, "genre": "Fantasy", "id": "BK004", "location": "Main Library - Fantasy F01", "published_year": 1997, "summary": "The first school-year adventure of a young wizard discovering a hidden magical world.", "title": "Harry Potter and the Philosopher's Stone"}, {"author": "J. K. Rowling", "available_copies": 2, "genre": "Fantasy", "id": "BK005", "location": "Main Library - Fantasy F02", "published_ye...
+[PASS] TR-02 (tool) score=1 latency_ms=2.722 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": false, "books": [{"author": "Robert C. Martin", "available_copies": 2, "genre": "Software Engineering", "id": "BK001", "location": "Main Library - Shelf A12", "published_year": 2008, "summary": "A practical guide to writing readable, maintainable software.", "title": "Clean Code"}], "case_sensitive": false, "genre": "", "limit": 5, "match_mode": "contains", "published_year": "", "query": "Clean Code", "returned_count": 1, "total_matches": 1}
+[PASS] TR-03 (tool) score=1 latency_ms=2.423 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": false, "books": [], "case_sensitive": false, "genre": "", "limit": 5, "match_mode": "contains", "published_year": "", "query": "Unknown Book", "returned_count": 0, "total_matches": 0}
+[PASS] TR-04 (tool) score=1 latency_ms=4.239 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": false, "books": [{"author": "Arthur Conan Doyle", "available_copies": 3, "genre": "Mystery", "id": "BK008", "location": "Main Library - Mystery M01", "published_year": 1892, "summary": "A collection of classic detective cases solved by Sherlock Holmes and Dr. Watson.", "title": "The Adventures of Sherlock Holmes"}, {"author": "Arthur Conan Doyle", "available_copies": 2, "genre": "Mystery", "id": "BK009", "location": "Main Library - Mystery M02", "published_yea...
+[PASS] TR-05 (tool) score=1 latency_ms=2.962 precision=1.0 recall=1.0
+  output: {"author": "Agatha Christie", "available_only": false, "books": [{"author": "Agatha Christie", "available_copies": 3, "genre": "Mystery", "id": "BK026", "location": "Main Library - Mystery M12", "published_year": 1926, "summary": "Hercule Poirot investigates a murder in a quiet English village.", "title": "The Murder of Roger Ackroyd"}], "case_sensitive": false, "genre": "", "limit": 5, "match_mode": "contains", "published_year": "", "query": "", "returned_count": 1, "total_matches": 1}
+[PASS] TR-06 (tool) score=1 latency_ms=3.267 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": false, "books": [{"author": "J. K. Rowling", "available_copies": 3, "genre": "Fantasy", "id": "BK004", "location": "Main Library - Fantasy F01", "published_year": 1997, "summary": "The first school-year adventure of a young wizard discovering a hidden magical world.", "title": "Harry Potter and the Philosopher's Stone"}], "case_sensitive": false, "genre": "", "limit": 5, "match_mode": "contains", "published_year": "1997", "query": "", "returned_count": 1, "tot...
+[PASS] TR-07 (tool) score=1 latency_ms=2.574 precision=1.0 recall=1.0
+  output: {"error": "Provide at least one search filter: title, author, genre, or published_year.", "filters": {}}
+[PASS] TR-08 (resource) score=1 latency_ms=3.953 precision=1.0 recall=1.0
+  output: {"author": "J. K. Rowling", "available_copies": 3, "genre": "Fantasy", "id": "BK004", "location": "Main Library - Fantasy F01", "published_year": 1997, "summary": "The first school-year adventure of a young wizard discovering a hidden magical world.", "title": "Harry Potter and the Philosopher's Stone"}
+[PASS] TR-09 (prompt) score=1 latency_ms=5.865 precision=1.0 recall=1.0
+  output: You are a helpful campus librarian. Recommend up to 3 books matching the Fantasy genre from the library catalog. Use a concise explanation and mention availability for every recommendation.
+Config score: 9/9
+
+CONFIG B - exact_lookup
+Parameters: {"available_only": false, "case_sensitive": false, "limit": 5, "match_mode": "exact", "prompt_max_items": 3, "prompt_tone": "concise"}
+Discovered tools: search_books
+[FAIL] TR-01 (tool) score=0 latency_ms=4.618 precision=0.0 recall=0.0
+  output: {"author": "", "available_only": false, "books": [], "case_sensitive": false, "genre": "", "limit": 5, "match_mode": "exact", "published_year": "", "query": "Harry Potter", "returned_count": 0, "total_matches": 0}
+[PASS] TR-02 (tool) score=1 latency_ms=2.875 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": false, "books": [{"author": "Robert C. Martin", "available_copies": 2, "genre": "Software Engineering", "id": "BK001", "location": "Main Library - Shelf A12", "published_year": 2008, "summary": "A practical guide to writing readable, maintainable software.", "title": "Clean Code"}], "case_sensitive": false, "genre": "", "limit": 5, "match_mode": "exact", "published_year": "", "query": "Clean Code", "returned_count": 1, "total_matches": 1}
+[PASS] TR-03 (tool) score=1 latency_ms=2.476 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": false, "books": [], "case_sensitive": false, "genre": "", "limit": 5, "match_mode": "exact", "published_year": "", "query": "Unknown Book", "returned_count": 0, "total_matches": 0}
+[PASS] TR-04 (tool) score=1 latency_ms=3.935 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": false, "books": [{"author": "Arthur Conan Doyle", "available_copies": 3, "genre": "Mystery", "id": "BK008", "location": "Main Library - Mystery M01", "published_year": 1892, "summary": "A collection of classic detective cases solved by Sherlock Holmes and Dr. Watson.", "title": "The Adventures of Sherlock Holmes"}, {"author": "Arthur Conan Doyle", "available_copies": 2, "genre": "Mystery", "id": "BK009", "location": "Main Library - Mystery M02", "published_yea...
+[PASS] TR-05 (tool) score=1 latency_ms=3.072 precision=1.0 recall=1.0
+  output: {"author": "Agatha Christie", "available_only": false, "books": [{"author": "Agatha Christie", "available_copies": 3, "genre": "Mystery", "id": "BK026", "location": "Main Library - Mystery M12", "published_year": 1926, "summary": "Hercule Poirot investigates a murder in a quiet English village.", "title": "The Murder of Roger Ackroyd"}], "case_sensitive": false, "genre": "", "limit": 5, "match_mode": "exact", "published_year": "", "query": "", "returned_count": 1, "total_matches": 1}
+[PASS] TR-06 (tool) score=1 latency_ms=3.513 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": false, "books": [{"author": "J. K. Rowling", "available_copies": 3, "genre": "Fantasy", "id": "BK004", "location": "Main Library - Fantasy F01", "published_year": 1997, "summary": "The first school-year adventure of a young wizard discovering a hidden magical world.", "title": "Harry Potter and the Philosopher's Stone"}], "case_sensitive": false, "genre": "", "limit": 5, "match_mode": "exact", "published_year": "1997", "query": "", "returned_count": 1, "total_...
+[PASS] TR-07 (tool) score=1 latency_ms=2.271 precision=1.0 recall=1.0
+  output: {"error": "Provide at least one search filter: title, author, genre, or published_year.", "filters": {}}
+[PASS] TR-08 (resource) score=1 latency_ms=3.83 precision=1.0 recall=1.0
+  output: {"author": "J. K. Rowling", "available_copies": 3, "genre": "Fantasy", "id": "BK004", "location": "Main Library - Fantasy F01", "published_year": 1997, "summary": "The first school-year adventure of a young wizard discovering a hidden magical world.", "title": "Harry Potter and the Philosopher's Stone"}
+[PASS] TR-09 (prompt) score=1 latency_ms=5.224 precision=1.0 recall=1.0
+  output: You are a helpful campus librarian. Recommend up to 3 books matching the Fantasy genre from the library catalog. Use a concise explanation and mention availability for every recommendation.
+Config score: 8/9
+
+CONFIG C - available_only
+Parameters: {"available_only": true, "case_sensitive": false, "limit": 5, "match_mode": "contains", "prompt_max_items": 3, "prompt_tone": "concise"}
+Discovered tools: search_books
+[FAIL] TR-01 (tool) score=0 latency_ms=4.518 precision=1.0 recall=0.75
+  output: {"author": "", "available_only": true, "books": [{"author": "J. K. Rowling", "available_copies": 3, "genre": "Fantasy", "id": "BK004", "location": "Main Library - Fantasy F01", "published_year": 1997, "summary": "The first school-year adventure of a young wizard discovering a hidden magical world.", "title": "Harry Potter and the Philosopher's Stone"}, {"author": "J. K. Rowling", "available_copies": 2, "genre": "Fantasy", "id": "BK005", "location": "Main Library - Fantasy F02", "published_yea...
+[PASS] TR-02 (tool) score=1 latency_ms=3.922 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": true, "books": [{"author": "Robert C. Martin", "available_copies": 2, "genre": "Software Engineering", "id": "BK001", "location": "Main Library - Shelf A12", "published_year": 2008, "summary": "A practical guide to writing readable, maintainable software.", "title": "Clean Code"}], "case_sensitive": false, "genre": "", "limit": 5, "match_mode": "contains", "published_year": "", "query": "Clean Code", "returned_count": 1, "total_matches": 1}
+[PASS] TR-03 (tool) score=1 latency_ms=3.201 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": true, "books": [], "case_sensitive": false, "genre": "", "limit": 5, "match_mode": "contains", "published_year": "", "query": "Unknown Book", "returned_count": 0, "total_matches": 0}
+[PASS] TR-04 (tool) score=1 latency_ms=2.875 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": true, "books": [{"author": "Arthur Conan Doyle", "available_copies": 3, "genre": "Mystery", "id": "BK008", "location": "Main Library - Mystery M01", "published_year": 1892, "summary": "A collection of classic detective cases solved by Sherlock Holmes and Dr. Watson.", "title": "The Adventures of Sherlock Holmes"}, {"author": "Arthur Conan Doyle", "available_copies": 2, "genre": "Mystery", "id": "BK009", "location": "Main Library - Mystery M02", "published_year...
+[PASS] TR-05 (tool) score=1 latency_ms=2.665 precision=1.0 recall=1.0
+  output: {"author": "Agatha Christie", "available_only": true, "books": [{"author": "Agatha Christie", "available_copies": 3, "genre": "Mystery", "id": "BK026", "location": "Main Library - Mystery M12", "published_year": 1926, "summary": "Hercule Poirot investigates a murder in a quiet English village.", "title": "The Murder of Roger Ackroyd"}], "case_sensitive": false, "genre": "", "limit": 5, "match_mode": "contains", "published_year": "", "query": "", "returned_count": 1, "total_matches": 1}
+[PASS] TR-06 (tool) score=1 latency_ms=2.741 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": true, "books": [{"author": "J. K. Rowling", "available_copies": 3, "genre": "Fantasy", "id": "BK004", "location": "Main Library - Fantasy F01", "published_year": 1997, "summary": "The first school-year adventure of a young wizard discovering a hidden magical world.", "title": "Harry Potter and the Philosopher's Stone"}], "case_sensitive": false, "genre": "", "limit": 5, "match_mode": "contains", "published_year": "1997", "query": "", "returned_count": 1, "tota...
+[PASS] TR-07 (tool) score=1 latency_ms=3.414 precision=1.0 recall=1.0
+  output: {"error": "Provide at least one search filter: title, author, genre, or published_year.", "filters": {}}
+[PASS] TR-08 (resource) score=1 latency_ms=5.06 precision=1.0 recall=1.0
+  output: {"author": "J. K. Rowling", "available_copies": 3, "genre": "Fantasy", "id": "BK004", "location": "Main Library - Fantasy F01", "published_year": 1997, "summary": "The first school-year adventure of a young wizard discovering a hidden magical world.", "title": "Harry Potter and the Philosopher's Stone"}
+[PASS] TR-09 (prompt) score=1 latency_ms=3.28 precision=1.0 recall=1.0
+  output: You are a helpful campus librarian. Recommend up to 3 books matching the Fantasy genre from the library catalog. Use a concise explanation and mention availability for every recommendation.
+Config score: 8/9
+
+CONFIG D - limited_results
+Parameters: {"available_only": false, "case_sensitive": false, "limit": 2, "match_mode": "contains", "prompt_max_items": 3, "prompt_tone": "concise"}
+Discovered tools: search_books
+[FAIL] TR-01 (tool) score=0 latency_ms=6.979 precision=1.0 recall=0.5
+  output: {"author": "", "available_only": false, "books": [{"author": "J. K. Rowling", "available_copies": 3, "genre": "Fantasy", "id": "BK004", "location": "Main Library - Fantasy F01", "published_year": 1997, "summary": "The first school-year adventure of a young wizard discovering a hidden magical world.", "title": "Harry Potter and the Philosopher's Stone"}, {"author": "J. K. Rowling", "available_copies": 2, "genre": "Fantasy", "id": "BK005", "location": "Main Library - Fantasy F02", "published_ye...
+[PASS] TR-02 (tool) score=1 latency_ms=5.144 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": false, "books": [{"author": "Robert C. Martin", "available_copies": 2, "genre": "Software Engineering", "id": "BK001", "location": "Main Library - Shelf A12", "published_year": 2008, "summary": "A practical guide to writing readable, maintainable software.", "title": "Clean Code"}], "case_sensitive": false, "genre": "", "limit": 2, "match_mode": "contains", "published_year": "", "query": "Clean Code", "returned_count": 1, "total_matches": 1}
+[PASS] TR-03 (tool) score=1 latency_ms=3.141 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": false, "books": [], "case_sensitive": false, "genre": "", "limit": 2, "match_mode": "contains", "published_year": "", "query": "Unknown Book", "returned_count": 0, "total_matches": 0}
+[FAIL] TR-04 (tool) score=0 latency_ms=3.916 precision=1.0 recall=0.4
+  output: {"author": "", "available_only": false, "books": [{"author": "Arthur Conan Doyle", "available_copies": 3, "genre": "Mystery", "id": "BK008", "location": "Main Library - Mystery M01", "published_year": 1892, "summary": "A collection of classic detective cases solved by Sherlock Holmes and Dr. Watson.", "title": "The Adventures of Sherlock Holmes"}, {"author": "Arthur Conan Doyle", "available_copies": 2, "genre": "Mystery", "id": "BK009", "location": "Main Library - Mystery M02", "published_yea...
+[PASS] TR-05 (tool) score=1 latency_ms=3.68 precision=1.0 recall=1.0
+  output: {"author": "Agatha Christie", "available_only": false, "books": [{"author": "Agatha Christie", "available_copies": 3, "genre": "Mystery", "id": "BK026", "location": "Main Library - Mystery M12", "published_year": 1926, "summary": "Hercule Poirot investigates a murder in a quiet English village.", "title": "The Murder of Roger Ackroyd"}], "case_sensitive": false, "genre": "", "limit": 2, "match_mode": "contains", "published_year": "", "query": "", "returned_count": 1, "total_matches": 1}
+[PASS] TR-06 (tool) score=1 latency_ms=4.859 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": false, "books": [{"author": "J. K. Rowling", "available_copies": 3, "genre": "Fantasy", "id": "BK004", "location": "Main Library - Fantasy F01", "published_year": 1997, "summary": "The first school-year adventure of a young wizard discovering a hidden magical world.", "title": "Harry Potter and the Philosopher's Stone"}], "case_sensitive": false, "genre": "", "limit": 2, "match_mode": "contains", "published_year": "1997", "query": "", "returned_count": 1, "tot...
+[PASS] TR-07 (tool) score=1 latency_ms=3.283 precision=1.0 recall=1.0
+  output: {"error": "Provide at least one search filter: title, author, genre, or published_year.", "filters": {}}
+[PASS] TR-08 (resource) score=1 latency_ms=5.145 precision=1.0 recall=1.0
+  output: {"author": "J. K. Rowling", "available_copies": 3, "genre": "Fantasy", "id": "BK004", "location": "Main Library - Fantasy F01", "published_year": 1997, "summary": "The first school-year adventure of a young wizard discovering a hidden magical world.", "title": "Harry Potter and the Philosopher's Stone"}
+[PASS] TR-09 (prompt) score=1 latency_ms=3.397 precision=1.0 recall=1.0
+  output: You are a helpful campus librarian. Recommend up to 3 books matching the Fantasy genre from the library catalog. Use a concise explanation and mention availability for every recommendation.
+Config score: 7/9
+
+CONFIG E - case_sensitive_detailed_prompt
+Parameters: {"available_only": false, "case_sensitive": true, "limit": 5, "match_mode": "contains", "prompt_max_items": 5, "prompt_tone": "detailed"}
+Discovered tools: search_books
+[PASS] TR-01 (tool) score=1 latency_ms=5.702 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": false, "books": [{"author": "J. K. Rowling", "available_copies": 3, "genre": "Fantasy", "id": "BK004", "location": "Main Library - Fantasy F01", "published_year": 1997, "summary": "The first school-year adventure of a young wizard discovering a hidden magical world.", "title": "Harry Potter and the Philosopher's Stone"}, {"author": "J. K. Rowling", "available_copies": 2, "genre": "Fantasy", "id": "BK005", "location": "Main Library - Fantasy F02", "published_ye...
+[PASS] TR-02 (tool) score=1 latency_ms=3.232 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": false, "books": [{"author": "Robert C. Martin", "available_copies": 2, "genre": "Software Engineering", "id": "BK001", "location": "Main Library - Shelf A12", "published_year": 2008, "summary": "A practical guide to writing readable, maintainable software.", "title": "Clean Code"}], "case_sensitive": true, "genre": "", "limit": 5, "match_mode": "contains", "published_year": "", "query": "Clean Code", "returned_count": 1, "total_matches": 1}
+[PASS] TR-03 (tool) score=1 latency_ms=3.014 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": false, "books": [], "case_sensitive": true, "genre": "", "limit": 5, "match_mode": "contains", "published_year": "", "query": "Unknown Book", "returned_count": 0, "total_matches": 0}
+[PASS] TR-04 (tool) score=1 latency_ms=4.246 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": false, "books": [{"author": "Arthur Conan Doyle", "available_copies": 3, "genre": "Mystery", "id": "BK008", "location": "Main Library - Mystery M01", "published_year": 1892, "summary": "A collection of classic detective cases solved by Sherlock Holmes and Dr. Watson.", "title": "The Adventures of Sherlock Holmes"}, {"author": "Arthur Conan Doyle", "available_copies": 2, "genre": "Mystery", "id": "BK009", "location": "Main Library - Mystery M02", "published_yea...
+[PASS] TR-05 (tool) score=1 latency_ms=4.446 precision=1.0 recall=1.0
+  output: {"author": "Agatha Christie", "available_only": false, "books": [{"author": "Agatha Christie", "available_copies": 3, "genre": "Mystery", "id": "BK026", "location": "Main Library - Mystery M12", "published_year": 1926, "summary": "Hercule Poirot investigates a murder in a quiet English village.", "title": "The Murder of Roger Ackroyd"}], "case_sensitive": true, "genre": "", "limit": 5, "match_mode": "contains", "published_year": "", "query": "", "returned_count": 1, "total_matches": 1}
+[PASS] TR-06 (tool) score=1 latency_ms=3.706 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": false, "books": [{"author": "J. K. Rowling", "available_copies": 3, "genre": "Fantasy", "id": "BK004", "location": "Main Library - Fantasy F01", "published_year": 1997, "summary": "The first school-year adventure of a young wizard discovering a hidden magical world.", "title": "Harry Potter and the Philosopher's Stone"}], "case_sensitive": true, "genre": "", "limit": 5, "match_mode": "contains", "published_year": "1997", "query": "", "returned_count": 1, "tota...
+[PASS] TR-07 (tool) score=1 latency_ms=2.183 precision=1.0 recall=1.0
+  output: {"error": "Provide at least one search filter: title, author, genre, or published_year.", "filters": {}}
+[PASS] TR-08 (resource) score=1 latency_ms=6.97 precision=1.0 recall=1.0
+  output: {"author": "J. K. Rowling", "available_copies": 3, "genre": "Fantasy", "id": "BK004", "location": "Main Library - Fantasy F01", "published_year": 1997, "summary": "The first school-year adventure of a young wizard discovering a hidden magical world.", "title": "Harry Potter and the Philosopher's Stone"}
+[FAIL] TR-09 (prompt) score=0 latency_ms=4.144 precision=0.0 recall=0.0
+  output: You are a helpful campus librarian. Recommend up to 5 books matching the Fantasy genre from the library catalog. Use a detailed explanation and mention availability for every recommendation.
+Config score: 8/9
+

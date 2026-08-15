@@ -1,0 +1,66 @@
+[
+  {
+    "id": "TR-01",
+    "kind": "tool",
+    "title": "Harry Potter",
+    "expected_ids": ["BK004", "BK005", "BK006", "BK007"],
+    "description": "Partial-title retrieval should return all four Harry Potter records."
+  },
+  {
+    "id": "TR-02",
+    "kind": "tool",
+    "title": "Clean Code",
+    "expected_ids": ["BK001"],
+    "description": "A complete title should return one record."
+  },
+  {
+    "id": "TR-03",
+    "kind": "tool",
+    "title": "Unknown Book",
+    "expected_ids": [],
+    "description": "An unknown title should return the same response structure with an empty result."
+  },
+  {
+    "id": "TR-04",
+    "kind": "tool",
+    "genre": "Mystery",
+    "expected_ids": ["BK008", "BK009", "BK010", "BK011", "BK026"],
+    "description": "A genre-only filter should return all Mystery books."
+  },
+  {
+    "id": "TR-05",
+    "kind": "tool",
+    "author": "Agatha Christie",
+    "expected_ids": ["BK026"],
+    "description": "An author-only filter should return the matching record."
+  },
+  {
+    "id": "TR-06",
+    "kind": "tool",
+    "published_year": "1997",
+    "expected_ids": ["BK004"],
+    "description": "A year-only filter should return the book published in that year."
+  },
+  {
+    "id": "TR-07",
+    "kind": "tool",
+    "title": "",
+    "expected_error": true,
+    "description": "An empty request should return a structured validation error."
+  },
+  {
+    "id": "TR-08",
+    "kind": "resource",
+    "book_id": "BK004",
+    "expected_id": "BK004",
+    "description": "A known URI should return the complete structured record."
+  },
+  {
+    "id": "TR-09",
+    "kind": "prompt",
+    "genre": "Fantasy",
+    "max_items": 3,
+    "tone": "concise",
+    "description": "The Prompt should preserve the genre argument."
+  }
+]

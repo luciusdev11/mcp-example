@@ -1,0 +1,177 @@
+
+
+QUESTION 01 - Fundamental
+What are the three MCP capability types implemented by the Campus Library
+Server?
+
+A. Tool, Resource, and Prompt
+B. Database, Spreadsheet, and Chart
+C. Client, Kernel, and Notebook
+D. HTTP, WebSocket, and TCP
+
+QUESTION 02 - Fundamental
+What is the main role of the search_books MCP Tool?
+
+A. To create a Jupyter kernel
+B. To perform a configurable library search action
+C. To register a custom domain
+D. To generate an HTML report only
+
+QUESTION 03 - Fundamental
+Which transport is intentionally kept fixed in the Round 2 experiment?
+
+A. Local stdio
+B. Remote HTTP
+C. WebSocket
+D. File transfer protocol
+
+QUESTION 04 - Fundamental
+What dependency version is pinned in requirements.txt for the MCP Python SDK?
+
+A. mcp[cli]==1.0.0
+B. mcp[cli]==2.0.0
+C. mcp[cli]>=3.0.0
+D. mcp-sdk==2026.07
+
+QUESTION 05 - Basic code reading
+What is the default value of the limit parameter in search_books?
+
+A. 1
+B. 2
+C. 5
+D. 20
+
+QUESTION 06 - Basic behavior
+What is the expected behavior of Configuration B, which uses
+match_mode="exact", when the query is Harry Potter?
+
+A. It returns all titles containing those two words.
+B. It can return no result because no complete title equals the query.
+C. It returns only books with available copies.
+D. It changes the request into a Prompt call.
+
+QUESTION 07 - Basic behavior
+What does case_sensitive=False do inside search_books?
+
+A. It normalizes text with casefold so uppercase and lowercase differences
+   do not normally prevent a match.
+B. It forces every title to be matched exactly.
+C. It removes all records with zero copies.
+D. It changes the result limit to 20.
+
+QUESTION 08 - Basic behavior
+Why can Configuration C return fewer Harry Potter records than Configuration A?
+
+A. C uses available_only=True, so BK007 is excluded because its
+   available_copies value is zero.
+B. C uses match_mode="exact", so all partial titles are rejected.
+C. C disables the Resource capability.
+D. C does not load books.json.
+
+QUESTION 09 - Resource understanding
+Which request reads one book record through the Resource capability?
+
+A. client.call_tool("search_books", request)
+B. client.get_prompt("recommend_books", arguments)
+C. client.read_resource("library://books/BK004")
+D. client.list_tools()
+
+QUESTION 10 - Prompt understanding
+What does recommend_books return?
+
+A. A reusable librarian instruction containing the requested filters, tone,
+   and maximum number of recommendations.
+B. A binary copy of the complete books.json file.
+C. A new MCP Server process for every recommendation.
+D. A ranking of configurations without reading Prompt arguments.
+
+QUESTION 11 - Validation
+What should happen when search_books receives
+published_year="twenty twenty"?
+
+A. The Server returns a structured validation error.
+B. The Server silently changes it to 2020.
+C. The Server reads library://books/twenty twenty.
+D. The Server returns every book and marks the request successful.
+
+QUESTION 12 - Metrics
+In score_ids, what does recall primarily measure?
+
+A. The proportion of expected IDs that were returned.
+B. The time required to create the virtual environment.
+C. The number of Prompt messages generated.
+D. The number of discovered Resource templates.
+
+QUESTION 13 - Metrics
+How is exact_match different from precision and recall in score_ids?
+
+A. exact_match compares the ordered ID lists, while precision and recall use
+   set overlap.
+B. exact_match measures latency, while precision measures the SDK version.
+C. exact_match is calculated only for Resource cases.
+D. exact_match ignores the expected IDs completely.
+
+QUESTION 14 - Experiment design
+What does the TRAINING phase mean in this project?
+
+A. Updating Machine Learning weights with gradient descent.
+B. Running known scenarios to compare candidate configurations and select a
+   configuration according to the ranking rule.
+C. Installing the MCP package for the first time.
+D. Converting stdio traffic into HTTP traffic.
+
+QUESTION 15 - Experiment design
+What does the TEST phase mean in this project?
+
+A. Running held-out scenarios after configuration selection.
+B. Repeating the virtual-environment installation.
+C. Running only the Resource capability.
+D. Formatting the presentation report.
+
+QUESTION 16 - Runner analysis
+How many raw Training records does run_phase create with five configurations
+and nine Training cases?
+
+A. 9
+B. 14
+C. 45
+D. 50
+
+QUESTION 17 - Runner analysis
+Why is the current E configuration not a controlled one-variable experiment?
+
+A. It changes case sensitivity and Prompt tone and max_items at the same time.
+B. It changes only the project folder name.
+C. It does not use the MCP Client.
+D. It removes the books catalog before every request.
+
+QUESTION 18 - Advanced interpretation
+Which conclusion is the most accurate for the current generated results?
+
+A. E is universally the best configuration for every MCP application.
+B. A is selected from the known Training cases, while E has the highest
+   observed Test pass rate; E should not be treated as a universal winner
+   because its parameter changes are coupled.
+C. Resource precision proves that the Prompt always produces high-quality
+   natural-language recommendations.
+D. The latency values prove a hardware-independent benchmark.
+
+ANSWER KEY
+01 - A
+02 - B
+03 - A
+04 - B
+05 - C
+06 - B
+07 - A
+08 - A
+09 - C
+10 - A
+11 - A
+12 - A
+13 - A
+14 - B
+15 - A
+16 - C
+17 - A
+18 - B

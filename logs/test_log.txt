@@ -1,0 +1,130 @@
+MCP PYTHON SDK ROUND 2 - TEST LOG
+Generated (UTC): 2026-08-10T09:53:51.404543+00:00
+Transport: stdio
+Server: Campus Library Experiment Server
+
+CONFIG A - baseline_contains
+Parameters: {"available_only": false, "case_sensitive": false, "limit": 5, "match_mode": "contains", "prompt_max_items": 3, "prompt_tone": "concise"}
+Discovered tools: search_books
+[PASS] TE-01 (tool) score=1 latency_ms=4.556 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": false, "books": [{"author": "Arthur Conan Doyle", "available_copies": 3, "genre": "Mystery", "id": "BK008", "location": "Main Library - Mystery M01", "published_year": 1892, "summary": "A collection of classic detective cases solved by Sherlock Holmes and Dr. Watson.", "title": "The Adventures of Sherlock Holmes"}], "case_sensitive": false, "genre": "", "limit": 5, "match_mode": "contains", "published_year": "", "query": "Sherlock Holmes", "returned_count": 1,...
+[FAIL] TE-02 (tool) score=0 latency_ms=3.675 precision=1.0 recall=0.5
+  output: {"author": "", "available_only": false, "books": [{"author": "J. K. Rowling", "available_copies": 3, "genre": "Fantasy", "id": "BK004", "location": "Main Library - Fantasy F01", "published_year": 1997, "summary": "The first school-year adventure of a young wizard discovering a hidden magical world.", "title": "Harry Potter and the Philosopher's Stone"}, {"author": "J. K. Rowling", "available_copies": 2, "genre": "Fantasy", "id": "BK005", "location": "Main Library - Fantasy F02", "published_ye...
+[PASS] TE-03 (tool) score=1 latency_ms=3.941 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": false, "books": [{"author": "Frank Herbert", "available_copies": 3, "genre": "Science Fiction", "id": "BK018", "location": "Main Library - Science Fiction S01", "published_year": 1965, "summary": "A sweeping science-fiction story set on a desert planet central to interstellar politics.", "title": "Dune"}], "case_sensitive": false, "genre": "", "limit": 5, "match_mode": "contains", "published_year": "", "query": "DUNE", "returned_count": 1, "total_matches": 1}
+[PASS] TE-04 (tool) score=1 latency_ms=3.761 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": false, "books": [{"author": "Arthur Conan Doyle", "available_copies": 3, "genre": "Mystery", "id": "BK008", "location": "Main Library - Mystery M01", "published_year": 1892, "summary": "A collection of classic detective cases solved by Sherlock Holmes and Dr. Watson.", "title": "The Adventures of Sherlock Holmes"}, {"author": "Arthur Conan Doyle", "available_copies": 2, "genre": "Mystery", "id": "BK009", "location": "Main Library - Mystery M02", "published_yea...
+[PASS] TE-05 (tool) score=1 latency_ms=3.133 precision=1.0 recall=1.0
+  output: {"author": "Arthur Conan Doyle", "available_only": false, "books": [{"author": "Arthur Conan Doyle", "available_copies": 3, "genre": "Mystery", "id": "BK008", "location": "Main Library - Mystery M01", "published_year": 1892, "summary": "A collection of classic detective cases solved by Sherlock Holmes and Dr. Watson.", "title": "The Adventures of Sherlock Holmes"}, {"author": "Arthur Conan Doyle", "available_copies": 2, "genre": "Mystery", "id": "BK009", "location": "Main Library - Mystery M0...
+[PASS] TE-06 (tool) score=1 latency_ms=4.723 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": false, "books": [{"author": "Agatha Christie", "available_copies": 3, "genre": "Mystery", "id": "BK026", "location": "Main Library - Mystery M12", "published_year": 1926, "summary": "Hercule Poirot investigates a murder in a quiet English village.", "title": "The Murder of Roger Ackroyd"}], "case_sensitive": false, "genre": "", "limit": 5, "match_mode": "contains", "published_year": "1926", "query": "", "returned_count": 1, "total_matches": 1}
+[PASS] TE-07 (tool) score=1 latency_ms=3.424 precision=1.0 recall=1.0
+  output: {"error": "published_year must be a numeric year.", "published_year": "twenty twenty"}
+[PASS] TE-08 (resource) score=1 latency_ms=5.356 precision=1.0 recall=1.0
+  output: {"book_id": "BK999", "error": "Book 'BK999' was not found."}
+[FAIL] TE-09 (prompt) score=0 latency_ms=3.244 precision=0.0 recall=0.0
+  output: You are a helpful campus librarian. Recommend up to 3 books matching books by Agatha Christie from the library catalog. Use a concise explanation and mention availability for every recommendation.
+[FAIL] TE-10 (prompt) score=0 latency_ms=3.509 precision=0.0 recall=0.0
+  output: You are a helpful campus librarian. Recommend up to 3 books matching books published in 1997 from the library catalog. Use a concise explanation and mention availability for every recommendation.
+Config score: 7/10
+
+CONFIG B - exact_lookup
+Parameters: {"available_only": false, "case_sensitive": false, "limit": 5, "match_mode": "exact", "prompt_max_items": 3, "prompt_tone": "concise"}
+Discovered tools: search_books
+[FAIL] TE-01 (tool) score=0 latency_ms=6.061 precision=0.0 recall=0.0
+  output: {"author": "", "available_only": false, "books": [], "case_sensitive": false, "genre": "", "limit": 5, "match_mode": "exact", "published_year": "", "query": "Sherlock Holmes", "returned_count": 0, "total_matches": 0}
+[FAIL] TE-02 (tool) score=0 latency_ms=3.442 precision=0.0 recall=0.0
+  output: {"author": "", "available_only": false, "books": [], "case_sensitive": false, "genre": "", "limit": 5, "match_mode": "exact", "published_year": "", "query": "the", "returned_count": 0, "total_matches": 0}
+[PASS] TE-03 (tool) score=1 latency_ms=2.948 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": false, "books": [{"author": "Frank Herbert", "available_copies": 3, "genre": "Science Fiction", "id": "BK018", "location": "Main Library - Science Fiction S01", "published_year": 1965, "summary": "A sweeping science-fiction story set on a desert planet central to interstellar politics.", "title": "Dune"}], "case_sensitive": false, "genre": "", "limit": 5, "match_mode": "exact", "published_year": "", "query": "DUNE", "returned_count": 1, "total_matches": 1}
+[PASS] TE-04 (tool) score=1 latency_ms=2.34 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": false, "books": [{"author": "Arthur Conan Doyle", "available_copies": 3, "genre": "Mystery", "id": "BK008", "location": "Main Library - Mystery M01", "published_year": 1892, "summary": "A collection of classic detective cases solved by Sherlock Holmes and Dr. Watson.", "title": "The Adventures of Sherlock Holmes"}, {"author": "Arthur Conan Doyle", "available_copies": 2, "genre": "Mystery", "id": "BK009", "location": "Main Library - Mystery M02", "published_yea...
+[PASS] TE-05 (tool) score=1 latency_ms=4.541 precision=1.0 recall=1.0
+  output: {"author": "Arthur Conan Doyle", "available_only": false, "books": [{"author": "Arthur Conan Doyle", "available_copies": 3, "genre": "Mystery", "id": "BK008", "location": "Main Library - Mystery M01", "published_year": 1892, "summary": "A collection of classic detective cases solved by Sherlock Holmes and Dr. Watson.", "title": "The Adventures of Sherlock Holmes"}, {"author": "Arthur Conan Doyle", "available_copies": 2, "genre": "Mystery", "id": "BK009", "location": "Main Library - Mystery M0...
+[PASS] TE-06 (tool) score=1 latency_ms=3.444 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": false, "books": [{"author": "Agatha Christie", "available_copies": 3, "genre": "Mystery", "id": "BK026", "location": "Main Library - Mystery M12", "published_year": 1926, "summary": "Hercule Poirot investigates a murder in a quiet English village.", "title": "The Murder of Roger Ackroyd"}], "case_sensitive": false, "genre": "", "limit": 5, "match_mode": "exact", "published_year": "1926", "query": "", "returned_count": 1, "total_matches": 1}
+[PASS] TE-07 (tool) score=1 latency_ms=2.416 precision=1.0 recall=1.0
+  output: {"error": "published_year must be a numeric year.", "published_year": "twenty twenty"}
+[PASS] TE-08 (resource) score=1 latency_ms=3.398 precision=1.0 recall=1.0
+  output: {"book_id": "BK999", "error": "Book 'BK999' was not found."}
+[FAIL] TE-09 (prompt) score=0 latency_ms=2.681 precision=0.0 recall=0.0
+  output: You are a helpful campus librarian. Recommend up to 3 books matching books by Agatha Christie from the library catalog. Use a concise explanation and mention availability for every recommendation.
+[FAIL] TE-10 (prompt) score=0 latency_ms=3.021 precision=0.0 recall=0.0
+  output: You are a helpful campus librarian. Recommend up to 3 books matching books published in 1997 from the library catalog. Use a concise explanation and mention availability for every recommendation.
+Config score: 6/10
+
+CONFIG C - available_only
+Parameters: {"available_only": true, "case_sensitive": false, "limit": 5, "match_mode": "contains", "prompt_max_items": 3, "prompt_tone": "concise"}
+Discovered tools: search_books
+[PASS] TE-01 (tool) score=1 latency_ms=4.279 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": true, "books": [{"author": "Arthur Conan Doyle", "available_copies": 3, "genre": "Mystery", "id": "BK008", "location": "Main Library - Mystery M01", "published_year": 1892, "summary": "A collection of classic detective cases solved by Sherlock Holmes and Dr. Watson.", "title": "The Adventures of Sherlock Holmes"}], "case_sensitive": false, "genre": "", "limit": 5, "match_mode": "contains", "published_year": "", "query": "Sherlock Holmes", "returned_count": 1, ...
+[FAIL] TE-02 (tool) score=0 latency_ms=2.612 precision=1.0 recall=0.5
+  output: {"author": "", "available_only": true, "books": [{"author": "J. K. Rowling", "available_copies": 3, "genre": "Fantasy", "id": "BK004", "location": "Main Library - Fantasy F01", "published_year": 1997, "summary": "The first school-year adventure of a young wizard discovering a hidden magical world.", "title": "Harry Potter and the Philosopher's Stone"}, {"author": "J. K. Rowling", "available_copies": 2, "genre": "Fantasy", "id": "BK005", "location": "Main Library - Fantasy F02", "published_yea...
+[PASS] TE-03 (tool) score=1 latency_ms=2.394 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": true, "books": [{"author": "Frank Herbert", "available_copies": 3, "genre": "Science Fiction", "id": "BK018", "location": "Main Library - Science Fiction S01", "published_year": 1965, "summary": "A sweeping science-fiction story set on a desert planet central to interstellar politics.", "title": "Dune"}], "case_sensitive": false, "genre": "", "limit": 5, "match_mode": "contains", "published_year": "", "query": "DUNE", "returned_count": 1, "total_matches": 1}
+[PASS] TE-04 (tool) score=1 latency_ms=2.184 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": true, "books": [{"author": "Arthur Conan Doyle", "available_copies": 3, "genre": "Mystery", "id": "BK008", "location": "Main Library - Mystery M01", "published_year": 1892, "summary": "A collection of classic detective cases solved by Sherlock Holmes and Dr. Watson.", "title": "The Adventures of Sherlock Holmes"}, {"author": "Arthur Conan Doyle", "available_copies": 2, "genre": "Mystery", "id": "BK009", "location": "Main Library - Mystery M02", "published_year...
+[PASS] TE-05 (tool) score=1 latency_ms=2.98 precision=1.0 recall=1.0
+  output: {"author": "Arthur Conan Doyle", "available_only": true, "books": [{"author": "Arthur Conan Doyle", "available_copies": 3, "genre": "Mystery", "id": "BK008", "location": "Main Library - Mystery M01", "published_year": 1892, "summary": "A collection of classic detective cases solved by Sherlock Holmes and Dr. Watson.", "title": "The Adventures of Sherlock Holmes"}, {"author": "Arthur Conan Doyle", "available_copies": 2, "genre": "Mystery", "id": "BK009", "location": "Main Library - Mystery M02...
+[PASS] TE-06 (tool) score=1 latency_ms=2.889 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": true, "books": [{"author": "Agatha Christie", "available_copies": 3, "genre": "Mystery", "id": "BK026", "location": "Main Library - Mystery M12", "published_year": 1926, "summary": "Hercule Poirot investigates a murder in a quiet English village.", "title": "The Murder of Roger Ackroyd"}], "case_sensitive": false, "genre": "", "limit": 5, "match_mode": "contains", "published_year": "1926", "query": "", "returned_count": 1, "total_matches": 1}
+[PASS] TE-07 (tool) score=1 latency_ms=2.761 precision=1.0 recall=1.0
+  output: {"error": "published_year must be a numeric year.", "published_year": "twenty twenty"}
+[PASS] TE-08 (resource) score=1 latency_ms=3.839 precision=1.0 recall=1.0
+  output: {"book_id": "BK999", "error": "Book 'BK999' was not found."}
+[FAIL] TE-09 (prompt) score=0 latency_ms=2.635 precision=0.0 recall=0.0
+  output: You are a helpful campus librarian. Recommend up to 3 books matching books by Agatha Christie from the library catalog. Use a concise explanation and mention availability for every recommendation.
+[FAIL] TE-10 (prompt) score=0 latency_ms=2.572 precision=0.0 recall=0.0
+  output: You are a helpful campus librarian. Recommend up to 3 books matching books published in 1997 from the library catalog. Use a concise explanation and mention availability for every recommendation.
+Config score: 7/10
+
+CONFIG D - limited_results
+Parameters: {"available_only": false, "case_sensitive": false, "limit": 2, "match_mode": "contains", "prompt_max_items": 3, "prompt_tone": "concise"}
+Discovered tools: search_books
+[PASS] TE-01 (tool) score=1 latency_ms=6.677 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": false, "books": [{"author": "Arthur Conan Doyle", "available_copies": 3, "genre": "Mystery", "id": "BK008", "location": "Main Library - Mystery M01", "published_year": 1892, "summary": "A collection of classic detective cases solved by Sherlock Holmes and Dr. Watson.", "title": "The Adventures of Sherlock Holmes"}], "case_sensitive": false, "genre": "", "limit": 2, "match_mode": "contains", "published_year": "", "query": "Sherlock Holmes", "returned_count": 1,...
+[FAIL] TE-02 (tool) score=0 latency_ms=3.407 precision=1.0 recall=0.2
+  output: {"author": "", "available_only": false, "books": [{"author": "J. K. Rowling", "available_copies": 3, "genre": "Fantasy", "id": "BK004", "location": "Main Library - Fantasy F01", "published_year": 1997, "summary": "The first school-year adventure of a young wizard discovering a hidden magical world.", "title": "Harry Potter and the Philosopher's Stone"}, {"author": "J. K. Rowling", "available_copies": 2, "genre": "Fantasy", "id": "BK005", "location": "Main Library - Fantasy F02", "published_ye...
+[PASS] TE-03 (tool) score=1 latency_ms=2.914 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": false, "books": [{"author": "Frank Herbert", "available_copies": 3, "genre": "Science Fiction", "id": "BK018", "location": "Main Library - Science Fiction S01", "published_year": 1965, "summary": "A sweeping science-fiction story set on a desert planet central to interstellar politics.", "title": "Dune"}], "case_sensitive": false, "genre": "", "limit": 2, "match_mode": "contains", "published_year": "", "query": "DUNE", "returned_count": 1, "total_matches": 1}
+[FAIL] TE-04 (tool) score=0 latency_ms=2.408 precision=1.0 recall=0.4
+  output: {"author": "", "available_only": false, "books": [{"author": "Arthur Conan Doyle", "available_copies": 3, "genre": "Mystery", "id": "BK008", "location": "Main Library - Mystery M01", "published_year": 1892, "summary": "A collection of classic detective cases solved by Sherlock Holmes and Dr. Watson.", "title": "The Adventures of Sherlock Holmes"}, {"author": "Arthur Conan Doyle", "available_copies": 2, "genre": "Mystery", "id": "BK009", "location": "Main Library - Mystery M02", "published_yea...
+[FAIL] TE-05 (tool) score=0 latency_ms=2.289 precision=1.0 recall=0.5
+  output: {"author": "Arthur Conan Doyle", "available_only": false, "books": [{"author": "Arthur Conan Doyle", "available_copies": 3, "genre": "Mystery", "id": "BK008", "location": "Main Library - Mystery M01", "published_year": 1892, "summary": "A collection of classic detective cases solved by Sherlock Holmes and Dr. Watson.", "title": "The Adventures of Sherlock Holmes"}, {"author": "Arthur Conan Doyle", "available_copies": 2, "genre": "Mystery", "id": "BK009", "location": "Main Library - Mystery M0...
+[PASS] TE-06 (tool) score=1 latency_ms=3.945 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": false, "books": [{"author": "Agatha Christie", "available_copies": 3, "genre": "Mystery", "id": "BK026", "location": "Main Library - Mystery M12", "published_year": 1926, "summary": "Hercule Poirot investigates a murder in a quiet English village.", "title": "The Murder of Roger Ackroyd"}], "case_sensitive": false, "genre": "", "limit": 2, "match_mode": "contains", "published_year": "1926", "query": "", "returned_count": 1, "total_matches": 1}
+[PASS] TE-07 (tool) score=1 latency_ms=2.15 precision=1.0 recall=1.0
+  output: {"error": "published_year must be a numeric year.", "published_year": "twenty twenty"}
+[PASS] TE-08 (resource) score=1 latency_ms=4.646 precision=1.0 recall=1.0
+  output: {"book_id": "BK999", "error": "Book 'BK999' was not found."}
+[FAIL] TE-09 (prompt) score=0 latency_ms=3.254 precision=0.0 recall=0.0
+  output: You are a helpful campus librarian. Recommend up to 3 books matching books by Agatha Christie from the library catalog. Use a concise explanation and mention availability for every recommendation.
+[FAIL] TE-10 (prompt) score=0 latency_ms=1.97 precision=0.0 recall=0.0
+  output: You are a helpful campus librarian. Recommend up to 3 books matching books published in 1997 from the library catalog. Use a concise explanation and mention availability for every recommendation.
+Config score: 5/10
+
+CONFIG E - case_sensitive_detailed_prompt
+Parameters: {"available_only": false, "case_sensitive": true, "limit": 5, "match_mode": "contains", "prompt_max_items": 5, "prompt_tone": "detailed"}
+Discovered tools: search_books
+[PASS] TE-01 (tool) score=1 latency_ms=6.528 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": false, "books": [{"author": "Arthur Conan Doyle", "available_copies": 3, "genre": "Mystery", "id": "BK008", "location": "Main Library - Mystery M01", "published_year": 1892, "summary": "A collection of classic detective cases solved by Sherlock Holmes and Dr. Watson.", "title": "The Adventures of Sherlock Holmes"}], "case_sensitive": true, "genre": "", "limit": 5, "match_mode": "contains", "published_year": "", "query": "Sherlock Holmes", "returned_count": 1, ...
+[FAIL] TE-02 (tool) score=0 latency_ms=5.495 precision=1.0 recall=0.5
+  output: {"author": "", "available_only": false, "books": [{"author": "J. K. Rowling", "available_copies": 3, "genre": "Fantasy", "id": "BK004", "location": "Main Library - Fantasy F01", "published_year": 1997, "summary": "The first school-year adventure of a young wizard discovering a hidden magical world.", "title": "Harry Potter and the Philosopher's Stone"}, {"author": "J. K. Rowling", "available_copies": 2, "genre": "Fantasy", "id": "BK005", "location": "Main Library - Fantasy F02", "published_ye...
+[FAIL] TE-03 (tool) score=0 latency_ms=4.633 precision=0.0 recall=0.0
+  output: {"author": "", "available_only": false, "books": [], "case_sensitive": true, "genre": "", "limit": 5, "match_mode": "contains", "published_year": "", "query": "DUNE", "returned_count": 0, "total_matches": 0}
+[PASS] TE-04 (tool) score=1 latency_ms=4.451 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": false, "books": [{"author": "Arthur Conan Doyle", "available_copies": 3, "genre": "Mystery", "id": "BK008", "location": "Main Library - Mystery M01", "published_year": 1892, "summary": "A collection of classic detective cases solved by Sherlock Holmes and Dr. Watson.", "title": "The Adventures of Sherlock Holmes"}, {"author": "Arthur Conan Doyle", "available_copies": 2, "genre": "Mystery", "id": "BK009", "location": "Main Library - Mystery M02", "published_yea...
+[PASS] TE-05 (tool) score=1 latency_ms=4.716 precision=1.0 recall=1.0
+  output: {"author": "Arthur Conan Doyle", "available_only": false, "books": [{"author": "Arthur Conan Doyle", "available_copies": 3, "genre": "Mystery", "id": "BK008", "location": "Main Library - Mystery M01", "published_year": 1892, "summary": "A collection of classic detective cases solved by Sherlock Holmes and Dr. Watson.", "title": "The Adventures of Sherlock Holmes"}, {"author": "Arthur Conan Doyle", "available_copies": 2, "genre": "Mystery", "id": "BK009", "location": "Main Library - Mystery M0...
+[PASS] TE-06 (tool) score=1 latency_ms=3.99 precision=1.0 recall=1.0
+  output: {"author": "", "available_only": false, "books": [{"author": "Agatha Christie", "available_copies": 3, "genre": "Mystery", "id": "BK026", "location": "Main Library - Mystery M12", "published_year": 1926, "summary": "Hercule Poirot investigates a murder in a quiet English village.", "title": "The Murder of Roger Ackroyd"}], "case_sensitive": true, "genre": "", "limit": 5, "match_mode": "contains", "published_year": "1926", "query": "", "returned_count": 1, "total_matches": 1}
+[PASS] TE-07 (tool) score=1 latency_ms=4.518 precision=1.0 recall=1.0
+  output: {"error": "published_year must be a numeric year.", "published_year": "twenty twenty"}
+[PASS] TE-08 (resource) score=1 latency_ms=5.952 precision=1.0 recall=1.0
+  output: {"book_id": "BK999", "error": "Book 'BK999' was not found."}
+[PASS] TE-09 (prompt) score=1 latency_ms=6.703 precision=1.0 recall=1.0
+  output: You are a helpful campus librarian. Recommend up to 5 books matching books by Agatha Christie from the library catalog. Use a detailed explanation and mention availability for every recommendation.
+[PASS] TE-10 (prompt) score=1 latency_ms=4.139 precision=1.0 recall=1.0
+  output: You are a helpful campus librarian. Recommend up to 5 books matching books published in 1997 from the library catalog. Use a detailed explanation and mention availability for every recommendation.
+Config score: 8/10
+

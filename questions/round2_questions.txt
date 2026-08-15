@@ -1,0 +1,151 @@
+MCP Python SDK - Round 2 Experiment Questions
+
+Instructions: Choose the best answer. The answer key is at the end.
+
+QUESTION 01
+What is the main purpose of changing Tool parameters across configurations?
+A. To compare how MCP capability behavior changes under controlled inputs.
+B. To replace the MCP Server with a spreadsheet.
+C. To avoid using an MCP Client.
+D. To make stdio behave like HTTP.
+
+QUESTION 02
+What does the TRAINING phase represent in this experiment?
+A. Machine Learning model weight updates.
+B. Known scenarios used to calibrate and compare candidate configurations.
+C. A replacement for the MCP handshake.
+D. A database backup operation.
+
+QUESTION 03
+What does the TEST phase represent?
+A. Held-out scenarios used after configuration selection.
+B. A second installation of Python.
+C. A list of MCP Prompt arguments.
+D. A Server source-code formatter.
+
+QUESTION 04
+Which parameter makes a search return only an exact title match?
+A. match_mode="exact"
+B. available_only=True
+C. prompt_tone="detailed"
+D. limit=2
+
+QUESTION 05
+What is the likely effect of setting limit=2 for a query with ten relevant records?
+A. Recall can decrease because only two records are returned.
+B. The MCP protocol changes from stdio to HTTP.
+C. The Server automatically returns all ten records.
+D. The Resource template is deleted.
+
+QUESTION 06
+What is the likely effect of case_sensitive=True for the query "DUNE"?
+A. It may fail to match the title "Dune" because letter case is different.
+B. It always returns every Science Fiction book.
+C. It changes the JSON schema into XML.
+D. It disables the Prompt capability.
+
+QUESTION 07
+What does available_only=True do in the Campus Library Tool?
+A. It removes records whose available_copies value is zero.
+B. It changes the book genre.
+C. It forces an exact title match.
+D. It reads a Resource URI.
+
+QUESTION 08
+Which metric measures the proportion of expected records that were returned?
+A. Recall
+B. Precision
+C. Latency
+D. Protocol version
+
+QUESTION 09
+Which metric measures the proportion of returned records that are relevant?
+A. Precision
+B. Recall
+C. Prompt tone
+D. Dataset size
+
+QUESTION 10
+Why should the experiment call capabilities through the MCP Client?
+A. To verify the real protocol path instead of directly calling Python functions.
+B. To avoid creating a Server.
+C. To make all results random.
+D. To remove the need for input schemas.
+
+QUESTION 11
+What should happen when the Client reads library://books/BK999?
+A. The Server should return a structured error for the unknown book ID.
+B. The Client should silently return BK004.
+C. The Prompt should generate a new book record.
+D. The Tool should switch to exact matching.
+
+QUESTION 12
+Why can Configuration A be a good baseline?
+A. It uses case-insensitive partial matching, a moderate limit, and includes all records.
+B. It always returns zero results.
+C. It only accepts exact titles and unavailable books.
+D. It bypasses the MCP transport.
+
+QUESTION 13
+Which MCP capability should be used when the client wants the server to perform a library search action?
+A. Tool
+B. Resource
+C. Prompt
+D. Transport
+
+QUESTION 14
+Which input is an example of a Resource request in this experiment?
+A. library://books/BK004
+B. genre="Mystery"
+C. match_mode="exact"
+D. tone="detailed"
+
+QUESTION 15
+What should the Server do when published_year="twenty twenty" is sent to the search Tool?
+A. Return a structured validation error.
+B. Silently convert it to 2020.
+C. Switch the request to the Resource capability.
+D. Return every book in the catalog.
+
+QUESTION 16
+Why are Prompt arguments such as genre and published_year tested separately from Tool filters?
+A. They represent reusable instruction input rather than a direct search action.
+B. Prompt arguments are never transmitted through MCP.
+C. Prompt arguments delete the catalog before execution.
+D. They force the transport to change from stdio to HTTP.
+
+ANSWER KEY
+01 - A
+02 - B
+03 - A
+04 - A
+05 - A
+06 - A
+07 - A
+08 - A
+09 - A
+10 - A
+11 - A
+12 - A
+13 - A
+14 - A
+15 - A
+16 - A
+
+SHORT EXPLANATIONS
+01 - Controlled parameter changes make the comparison reproducible.
+02 - Training means calibration on known cases in this protocol experiment.
+03 - Test means evaluation on held-out cases.
+04 - exact compares the normalized title with the complete query.
+05 - A small limit can reduce recall.
+06 - Case-sensitive matching does not normalize uppercase and lowercase letters.
+07 - Unavailable records have available_copies equal to zero.
+08 - Recall is expected items retrieved divided by expected items.
+09 - Precision is relevant returned items divided by returned items.
+10 - The Client path proves the MCP integration itself.
+11 - The Resource returns a structured error instead of an unrelated record.
+12 - Configuration A is a balanced default for partial-title search.
+13 - A Tool is designed for an action such as searching the library.
+14 - The library://books/{book_id} URI identifies a readable Resource.
+15 - The Server validates the year and reports invalid input without crashing.
+16 - A Prompt returns reusable instructions, so its arguments have a different role from Tool filters.
